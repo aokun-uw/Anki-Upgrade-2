@@ -1,0 +1,6 @@
+rapidfuzz
+streamlit
+PyMuPDF
+genanki
+openai
+langchain-text-splitters
